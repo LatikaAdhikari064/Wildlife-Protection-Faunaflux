@@ -1,12 +1,12 @@
-# 🐾 FaunaFlux – Wildlife Conservation Platform
+#  FaunaFlux – Wildlife Conservation Platform 🌱🐼
 
 > A digital wildlife conservation platform designed to connect citizens and forest authorities, enabling wildlife monitoring, reporting, community participation, and data-driven conservation.
 
-## 🌐 Live Website
+## Live Website
 
 🔗 **Live Demo:** https://flauna-flux.vercel.app/
 
-## 📌 Overview
+## Overview
 
 FaunaFlux is a wildlife conservation platform that aims to create a centralized digital ecosystem for communication between citizens and forest authorities.
 
@@ -16,7 +16,7 @@ The project was developed with a focus on **responsive frontend development, RES
 
 ---
 
-## ✨ Key Features
+## Key Features
 
 ### 👤 Citizen Features
 
@@ -45,7 +45,7 @@ The project was developed with a focus on **responsive frontend development, RES
 
 ---
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 ### Frontend
 
@@ -78,7 +78,7 @@ The project was developed with a focus on **responsive frontend development, RES
 
 ---
 
-## 🏗️ System Architecture
+## System Architecture
 
 ```text
                     ┌─────────────────────┐
